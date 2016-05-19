@@ -20,5 +20,5 @@ This is the status for a class which does not yet have a repository host. These 
 
 ### Status: Closed	
 
-This is the status for a class which has been completed. Must be applied manually from the class details page. A yellow staff action box presents the opportunity to enter a session and/or section headcount, and choose whether or not to send an assessment to the class requester/s. 
+This is the status for a class which has been completed. Closed classes file under "My Closed Classes" in the **Completed Classes** tab of the Dashboard. This status must be applied manually from the class details page. A yellow staff action box presents the opportunity to enter a session and/or section headcount, and choose whether or not to send an assessment to the class requester/s. 
          
