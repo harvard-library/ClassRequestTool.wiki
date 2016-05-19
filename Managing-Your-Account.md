@@ -8,7 +8,7 @@ Fill in fields as directed. Username, email and password are mandatory.
 
 Select “Sign up” button.
 
-Notify your repository’s administrator that an account has been established. All new accounts are set as patron accounts by default. Your administrator will need to alter your account settings, affiliating you with a repository (or repositories) and identifying your role (staff or admin). Superadmins may also designated staff affiliates as staff, admin, or superadmin. 
+Notify your repository’s administrator that an account has been established. All new accounts are set as patron accounts by default. An administrator or superadministrator will need to alter your account settings, affiliating you with a repository (or repositories) and identifying your role (staff or admin). 
 
 ## Change Forgotten Password
  
