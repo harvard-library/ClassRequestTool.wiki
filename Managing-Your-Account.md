@@ -1,4 +1,4 @@
-# Create New Account
+## Create New Account
 
 Select “Sign In/Sign Up” button in upper right corner of page.
 
@@ -10,7 +10,7 @@ Select “Sign up” button.
 
 Notify your repository’s administrator that an account has been established. All new accounts are set as patron accounts by default. Your administrator will need to alter your account settings, affiliating you with a repository (or repositories) and identifying your role (staff or admin). Superadmins may also designated staff affiliates as staff, admin, or superadmin. 
 
-# Change Forgotten Password
+## Change Forgotten Password
  
 Direct browser to http://classrequest.harvard.library.edu.
 
@@ -22,7 +22,7 @@ Enter the email address used to establish your account and select the button und
 
 An email will be sent with a link to reset your password. Follow instructions to establish new password.
   
-# Change Known Password
+## Change Known Password
 
 Sign into your existing account.
 
@@ -34,7 +34,7 @@ Enter your existing password to confirm account ownership.
 
 Select "Update" button.
 
-# Cancel Account
+## Cancel Account
 
 Sign into your account.
 
