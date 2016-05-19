@@ -6,13 +6,13 @@ A new "Request a Class Visit" form will open.
 
 ### Filling in the form:
 
-**Location **is determined by the selection made from the homepage "Request a Class" box. If a selection is made, the repository should appear following the Location designation. If no site has been selected, the request will be designated "Homeless" and a new class notification will be sent to all admins at all registered repositories. It is possible to change the site in the yellow "Assign Library/Archive" box. 
+**Location** is determined by the selection made from the homepage "Request a Class" box. If a selection is made, the repository should appear following the Location designation. If no site has been selected, the request will be designated "Homeless" and a new class notification will be sent to all admins at all registered repositories. It is possible to change the site in the yellow "Assign Library/Archive" box. 
 
 **Primary Contact** will also import based on the logged in user's details, but are editable fields. To send confirmation of class request and any future notifications to the patron, be sure to enter the patron's email address.
 
 **Additional Contacts** may be added. This is useful for including co-teachers, teaching assistants/fellows, etc.
 
-The **Class Information** section of the form requires entry of a **Class Title**, **Number of Students**, and a **Class Goal**. Selecting **Affiliation **of the requester here may also be useful for reporting purposes.
+The **Class Information** section of the form requires entry of a **Class Title**, **Number of Students**, and a **Class Goal**. Selecting **Affiliation** of the requester here may also be useful for reporting purposes.
 
 Select any needed **Staff Involvements** and affiliate a **Primary Staff Contact** and any **Additional Staff** in the Staff Services section. **Collaborations** with any other registered repositories may also be indicated here. 
 
