@@ -10,10 +10,11 @@ Handles booking classes from start to finish, keeping a traceable record of inte
 * Accepts requests via authenticated form
 * Automatically routes requests to relevant teaching staff and administrators
 * Handles scheduling of classes
-* * Supports variety of scheduling options:
-* * * Single session classes,
-* * * Multi-section classes, and
-* * * Multiple session classes
+
+Supports variety of scheduling options:
+* Single session classes,
+* Multi-section classes, and
+* Multiple session classes
 
 Provides dynamic dashboard for staff to see and sort all upcoming classes at a repository
 
