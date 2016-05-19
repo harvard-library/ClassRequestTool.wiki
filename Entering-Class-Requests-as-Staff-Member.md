@@ -14,11 +14,11 @@ A new "Request a Class Visit" form will open.
 
 The **Class Information** section of the form requires entry of a **Class Title**, **Number of Students**, and a **Class Goal**. Selecting **Affiliation **of the requester here may also be useful for reporting purposes.
 
-Select any needed **Staff Involvements** and affiliate a **Primary Staff Contact** and any **Additional Staff** in the Staff Services section. **Collaborations **with any other registered repositories may also be indicated here. 
+Select any needed **Staff Involvements** and affiliate a **Primary Staff Contact** and any **Additional Staff** in the Staff Services section. **Collaborations** with any other registered repositories may also be indicated here. 
 
 **Class Duration** is a required value.
 
-As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered <a name="backentry">(more detail here).</a>
+As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered [(more detail here)](#backentry).
 
 Adding additional Sections indicates separate groups of students from the same class will come at different times to interact the same materials. 
 
