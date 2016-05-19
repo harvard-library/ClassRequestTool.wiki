@@ -18,7 +18,7 @@ Select any needed **Staff Involvements** and affiliate a **Primary Staff Contact
 
 **Class Duration** is a required value.
 
-As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered [(more detail here)]((#backentry)).
+As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered <a name="backentry">(more detail here).</a>
 
 Adding additional Sections indicates separate groups of students from the same class will come at different times to interact the same materials. 
 
