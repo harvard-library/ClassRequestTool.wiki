@@ -18,7 +18,7 @@ Select any needed **Staff Involvements** and affiliate a **Primary Staff Contact
 
 **Class Duration** is a required value.
 
-As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered [(more detail here)](#backentry).
+As a staff member, you may skip the **Requested Date/Time** and enter the **Actual Date/Time**. Values for past dates may be entered [(more detail here)]((#backentry)).
 
 Adding additional Sections indicates separate groups of students from the same class will come at different times to interact the same materials. 
 
@@ -34,13 +34,13 @@ Any Technology needed to support the class may also be entered.
 
 When form has been completed, click the "Submit Request" button.
 
-## [Retroactively affiliating a patron with a staff-entered request](#backentry)
+## Retroactively affiliating a patron with a staff-entered request
 
 The logged in user's details will automatically appear in a new class request, but these are editable fields and may be altered to reflect the instructor’s information. If the patron has a registered account and staff enter their details in the request form, the request will file under the patron's account. This facilitates patron access to past class requests and details, as well as providing the option for the patron to leave notes and questions on the class request.
 
 If you have entered a class request for an instructor without a current account, it is possible to affiliate the request with the patron at any point in the future if the patron does establish an account.
 
-## Entering classes in the past
+## [Entering classes in the past](#backentry)
 
 While patrons may only enter ﻿class requests with a date in the future, staff may back-enter classes. This may be used to retroactively capture the data for all classes in a fiscal year or to enter classes not requested through the usual channel.
 
