@@ -6,13 +6,13 @@ _The remaining sections of this topic describe tasks that library staff members 
 
 **Note**: After you change or update any information on the Edit Class screen, make sure to select the **Update Request** button to save your changes.
 
-### Assigning a library or archive to a homeless class, or changing the host repository 
+### Assigning a Repository to a Homeless class, or Changing the Host Repository 
 
 A homeless class does not yet have an assigned library or archive. An instructor may request a class without indicating a library or archive. In this situation, the instructor may need staff guidance in selecting the most appropriate library or archive for the topic of the class. In another scenario, a request may be best fulfilled at a different repository than the one originally selected and the site may be changed to reflect the more appropriate host.
 
 To change or add a repository, make a selection from the **Assign/Library Archive** drop-down list. 
 
-### Taking responsibility for a class or assigning responsibility
+### Taking Responsibility for a Class or Assigning Responsibility
 
 The CRT considers a class unclaimed until a library staff member takes responsibility for the class or assigns it to another library staff member.
 
@@ -25,7 +25,7 @@ Some classes may be served by more than one repository. Superadmins in CRT may s
 
 The Collaboration dropdown menu lists all affiliated repositories in a CRT instance. Once a repository has been selected, a list of the possible collaborative actions will be displayed. There is no limit on the number of collaborative actions one may select.
 
-### Scheduling class visits
+### Scheduling Class Visits
 
 The requester of a class can select preferred dates and times for classes and sections. However, the classes and sections remain unscheduled until a library staff member explicitly confirms the date/s and time/s in the Scheduling Class Visits section of the Edit Class screen and sets them as "Actual Dates." Each section or session requested may also be confirmed for a particular room affiliated with the repository.
 
@@ -45,7 +45,7 @@ Staff may also add a **pre-class appointment** with the requester/s from the Edi
 
 **Note**: After you change or update any information on the Edit Class screen, make sure to select the Update Request button to save your changes.
 
-### Confirming classes
+### Confirming Classes
 
 Refer to your repository's established workflow. Some sites may confirm classes in Aeon or another circulation system. If using CRT for confirmation, check the box in the final yellow staff action area to send email notification of confirmed or changed class date/time and (if applicable) scheduled pre-class appointment to requester/s.
 
@@ -60,9 +60,9 @@ When a class cannot be accommodated or plans change, but a record of the request
 Only Superadmins may delete class requests. Deleted classes are not recoverable.
 
 
-## Add Notes Class Request
+## Class Request Notes 
 
-### Adding a new note
+### Adding a New Note
 
 To add a new note, type the desired text in the **Add a Note** field.
 
@@ -71,13 +71,13 @@ By default, notes appear only to staff members. To make your note visible to cla
 After you finish typing the text of the note, click **Post**.
 
 
-## Deleting a note
+### Deleting a Note
 
 To delete an existing note, click the corresponding Delete link in the Notes section of the Class Summary page.
 
 Confirm intention to delete. This action may not be undone.
 
-## Closing a class 
+## Closing a Class 
 
 To close a class, use the yellow box that appears below the Notes section on the Class Summary screen. 
 
