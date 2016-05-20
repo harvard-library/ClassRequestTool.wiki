@@ -1,15 +1,12 @@
 ## Load Class Request Tool Addon Files:
 
-Locate master files. There should be four and all are required:
-
-Layout.xml
+Locate master files. These files are available [via Atlas Systems](https://prometheus.atlas-sys.com/display/ILLiadAddons/Aeon+Class+Request+Tool+Addon). There should be four and all are required:
 
 
-ClassRequestTool.lua
-
-Config.xml
-
-DataMapping.lua
+* Layout.xml
+* ClassRequestTool.lua
+* Config.xml
+* DataMapping.lua
 
 
 Save these files in C:\Users\[USER]\Documents\Aeon\Addons
