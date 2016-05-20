@@ -1,0 +1,6 @@
+
+Classes in the CRT may be imported directly into Aeon﻿, eliminating the need for manual data entry. To import into Aeon, the CRT addon must be installed. Following installation, sign into Aeon and click the "Activity" button in the "Home" tab. This will open a new Activity Form. 
+
+Select the third tab, "Class Request," on the Activity Form. This selection will open up the CRT within Aeon. Sign into the tool as per usual if auto-login has not be enabled from the Aeon addon. From the CRT dashboard, select the class you wish to import by clicking on the title of the class. If you first need to enter a confirmed class time for the class or to alter any details of the class, etc., it is best to do so before importing. Enter these details and then navigate back to the class request's Summary Page in order to import.  
+
+In the top ribbon of the page click on the yellow arrow "Import" button. Then, click open the "Details" tab on the Activity Form. All fields for which data have been filled should appear now within the Event Form. These fields will be highlighted in yellow indicating that changes have been made to the fields. The changes must be committed to the form by clicking on the "Save" icon (a disc) in the upper left corner of the form. This action saves the data and creates an unique event in Aeon. 
