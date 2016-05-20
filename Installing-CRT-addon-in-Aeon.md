@@ -3,8 +3,12 @@
 Locate master files. There should be four and all are required:
 
 Layout.xml
+
+
 ClassRequestTool.lua
+
 Config.xml
+
 DataMapping.lua
 
 
